@@ -1,19 +1,6 @@
 {
- "cash": 840.1068134191821,
- "positions": {
-  "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp": {
-   "name": "QI / SOL",
-   "qty": 13077.106389307011,
-   "avg": 0.004232089606186585,
-   "peak": 0.004232089606186585,
-   "last": 0.004232089606186585,
-   "liq": 142880.4639,
-   "bought": "2026-12-04T22:07:19+00:00",
-   "missing": 0,
-   "cost_usd": 56.44008733927146,
-   "rt_cost": 3.89
-  }
- },
+ "cash": 887.3576796782069,
+ "positions": {},
  "cooldown": [
   "EWiqwm9wXVoj5yyb8VV2FkS9rc5HWJ3PmtwCKuv94P24",
   "4zyGG3NZ4td2dxSPoeY2rqfiU5MDbFeeSVeVR2KR1PwP",
@@ -25,7 +12,8 @@
   "67BwjNjSjbdPP3KPi6GDeevK25QGrprwFTTmQE4wSziR",
   "HcyYBrZVFDDVBLtLxL5C1HDJND1p86BoNA6m7MjBKE3p",
   "2XhQqp1vDVxtaa21bPsekQF5gjts9euqRPSZ6Urs41qk",
-  "FbR7WmU8WAAzSLsgwthiqAivzifdsW381FW3p4Vkmiru"
+  "FbR7WmU8WAAzSLsgwthiqAivzifdsW381FW3p4Vkmiru",
+  "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp"
  ],
  "bench": {
   "sol_qty": 9.693858826046165
@@ -394,5 +382,5 @@
    "done": []
   }
  },
- "streak": 1
+ "streak": 2
 }
